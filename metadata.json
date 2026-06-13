@@ -1,0 +1,6 @@
+{
+  "name": "OpenWorld AI",
+  "description": "An interactive, massive-scale dynamic indexer and workflow automation console with RAG-powered querying, token efficiency tracking, visual analytics, and flexible file CRUD operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
